@@ -1,0 +1,126 @@
+{
+  "pythonVersion": "3.12.14",
+  "scope": "24 fixed authored snippets only; no learner input",
+  "results": [
+    {
+      "id": "python-01",
+      "answer": "3",
+      "passed": true
+    },
+    {
+      "id": "python-02",
+      "answer": "6",
+      "passed": true
+    },
+    {
+      "id": "python-03",
+      "answer": "otter",
+      "passed": true
+    },
+    {
+      "id": "python-04",
+      "answer": "5",
+      "passed": true
+    },
+    {
+      "id": "python-05",
+      "answer": "8",
+      "passed": true
+    },
+    {
+      "id": "python-06",
+      "answer": "7",
+      "passed": true
+    },
+    {
+      "id": "python-07",
+      "answer": "pencils",
+      "passed": true
+    },
+    {
+      "id": "python-08",
+      "answer": "#",
+      "passed": true
+    },
+    {
+      "id": "python-09",
+      "answer": "5",
+      "passed": true
+    },
+    {
+      "id": "python-10",
+      "answer": "12",
+      "passed": true
+    },
+    {
+      "id": "python-11",
+      "answer": "3",
+      "passed": true
+    },
+    {
+      "id": "python-12",
+      "answer": "1",
+      "passed": true
+    },
+    {
+      "id": "python-13",
+      "answer": "sunrise",
+      "passed": true
+    },
+    {
+      "id": "python-14",
+      "answer": "4",
+      "passed": true
+    },
+    {
+      "id": "python-15",
+      "answer": "c",
+      "passed": true
+    },
+    {
+      "id": "python-16",
+      "answer": "6",
+      "passed": true
+    },
+    {
+      "id": "python-17",
+      "answer": "True",
+      "passed": true
+    },
+    {
+      "id": "python-18",
+      "answer": "False",
+      "passed": true
+    },
+    {
+      "id": "python-19",
+      "answer": "ready",
+      "passed": true
+    },
+    {
+      "id": "python-20",
+      "answer": "wait",
+      "passed": true
+    },
+    {
+      "id": "python-21",
+      "answer": "2",
+      "passed": true
+    },
+    {
+      "id": "python-22",
+      "answer": "2",
+      "passed": true
+    },
+    {
+      "id": "python-23",
+      "answer": "1",
+      "passed": true
+    },
+    {
+      "id": "python-24",
+      "answer": "6",
+      "passed": true
+    }
+  ]
+}

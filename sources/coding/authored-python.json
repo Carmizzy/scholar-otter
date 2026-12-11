@@ -1,0 +1,122 @@
+[
+  {
+    "id": "python-01",
+    "code": "count = 3\nprint(count)",
+    "answer": "3"
+  },
+  {
+    "id": "python-02",
+    "code": "score = 4\nscore = score + 2\nprint(score)",
+    "answer": "6"
+  },
+  {
+    "id": "python-03",
+    "code": "label = \"otter\"\nprint(label)",
+    "answer": "otter"
+  },
+  {
+    "id": "python-04",
+    "code": "count = 2\ncount = 5\nprint(count)",
+    "answer": "5"
+  },
+  {
+    "id": "python-05",
+    "code": "x = 8\ny = x\nx = 2\nprint(y)",
+    "answer": "8"
+  },
+  {
+    "id": "python-06",
+    "code": "total = 3 + 4\nprint(total)",
+    "answer": "7"
+  },
+  {
+    "id": "python-07",
+    "code": "pencils = 6",
+    "answer": "pencils"
+  },
+  {
+    "id": "python-08",
+    "code": "# count objects\nprint(4)",
+    "answer": "#"
+  },
+  {
+    "id": "python-09",
+    "code": "print(9 - 4)",
+    "answer": "5"
+  },
+  {
+    "id": "python-10",
+    "code": "print(3 * 4)",
+    "answer": "12"
+  },
+  {
+    "id": "python-11",
+    "code": "print(10 // 3)",
+    "answer": "3"
+  },
+  {
+    "id": "python-12",
+    "code": "print(10 % 3)",
+    "answer": "1"
+  },
+  {
+    "id": "python-13",
+    "code": "print(\"sun\" + \"rise\")",
+    "answer": "sunrise"
+  },
+  {
+    "id": "python-14",
+    "code": "print(len(\"tree\"))",
+    "answer": "4"
+  },
+  {
+    "id": "python-15",
+    "code": "print(\"cat\"[0])",
+    "answer": "c"
+  },
+  {
+    "id": "python-16",
+    "code": "print(int(\"4\") + 2)",
+    "answer": "6"
+  },
+  {
+    "id": "python-17",
+    "code": "print(3 > 1)",
+    "answer": "True"
+  },
+  {
+    "id": "python-18",
+    "code": "print(2 == 5)",
+    "answer": "False"
+  },
+  {
+    "id": "python-19",
+    "code": "if 4 > 2:\n    print(\"ready\")\nelse:\n    print(\"wait\")",
+    "answer": "ready"
+  },
+  {
+    "id": "python-20",
+    "code": "if 1 > 3:\n    print(\"ready\")\nelse:\n    print(\"wait\")",
+    "answer": "wait"
+  },
+  {
+    "id": "python-21",
+    "code": "for name in [\"Ada\", \"Leo\"]:\n    print(name)",
+    "answer": "2"
+  },
+  {
+    "id": "python-22",
+    "code": "for n in range(3):\n    print(n)",
+    "answer": "2"
+  },
+  {
+    "id": "python-23",
+    "code": "for n in range(1, 4):\n    print(n)",
+    "answer": "1"
+  },
+  {
+    "id": "python-24",
+    "code": "total = 0\nfor n in [1, 2, 3]:\n    total = total + n\nprint(total)",
+    "answer": "6"
+  }
+]
